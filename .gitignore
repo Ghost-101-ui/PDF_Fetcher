@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# Downloads
+downloads/
+
+# Test output
+test_output.txt
+debug_springer.py
+test_new_services.py
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+streamlit
+requests
+aiohttp
+pandas
+tqdm
+beautifulsoup4
+scholarly
